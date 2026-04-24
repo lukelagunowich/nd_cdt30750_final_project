@@ -1,0 +1,43 @@
+CASE STUDY: NovaBridge SaaS — Strategic Inflection Point
+
+BACKGROUND
+NovaBridge is a 4-year-old B2B SaaS company offering a project management platform
+tailored to mid-market professional services firms (50–500 employees). The product
+launched with strong traction, reaching $8M ARR by year 2. However, the competitive
+landscape has shifted significantly with the entrance of well-funded incumbents offering
+overlapping features at lower price points.
+
+CURRENT SITUATION (Q4 Fiscal Year)
+- ARR: $9.2M (growth has slowed from 40% YoY to 8% YoY over the last 18 months)
+- Monthly churn rate: 3.1% (up from 1.4% two years ago)
+- Customer base: 310 active accounts
+- Burn rate: $620K/month
+- Runway: approximately 14 months at current burn
+- Headcount: 52 employees (18 in engineering, 12 in sales/marketing, 10 in CS, 12 in G&A)
+- NPS: 31 (down from 47 eighteen months ago)
+- Top churn reasons (exit surveys): missing integrations (38%), pricing (29%), feature gaps vs. competitors (22%), other (11%)
+
+MARKET CONTEXT
+- The project management SaaS market is projected to grow 12% CAGR through 2028
+- Two new well-funded competitors entered the mid-market segment in the past year
+- Enterprise segment (1,000+ employees) remains largely underserved by purpose-built tools
+- A niche opportunity exists in the legal services vertical, where compliance and matter
+  management workflows are poorly served by generic PM tools
+- The company holds 3 provisional patents around workflow automation that are relevant
+  to the legal vertical
+
+OPTIONS UNDER CONSIDERATION
+1. DEFEND & OPTIMIZE: Double down on the existing ICP (mid-market professional services),
+   cut costs 20%, invest in the top 3 missing integrations, and compete on service quality.
+2. ENTERPRISE UPMARKET PIVOT: Retarget sales and product toward enterprise accounts (1,000+
+   employees), extend contract values (target $80K+ ACV vs. current $29K average), accept
+   an 18-month transition period with slower new logos.
+3. VERTICAL FOCUS — LEGAL: Narrow the ICP to legal services firms, build compliance and
+   matter-management features leveraging existing patents, charge a premium (target $55K ACV),
+   and become the category leader in a defensible niche.
+
+THE DECISION
+The board has called an emergency strategy session. Leadership must present a recommended
+path forward within 30 days. The company cannot afford to pursue more than one option in
+parallel given the 14-month runway. The chosen strategy must stabilize churn within 6 months
+and return the company to 20%+ ARR growth within 12 months to support a Series B raise.

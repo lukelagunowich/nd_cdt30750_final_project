@@ -1,0 +1,60 @@
+CASE STUDY: GlobaPharm — Market Entry & Product Launch
+
+BACKGROUND
+GlobaPharm is a leading global pharmaceutical company that has developed "Pharma-C," 
+a new preventative drug for the common cold. The drug is highly effective, 
+reducing the duration and severity of cold symptoms significantly. The company 
+now needs to decide whether to launch the product in the German market, which 
+represents a major European opportunity.
+
+CURRENT SITUATION
+- Product: Pharma-C (Preventative Cold Medication)
+- Target Market: Germany
+- Manufacturing Cost: €2.00 per pack
+- Target Consumer Price: €10.00 per pack (incl. VAT)
+- Distribution: Pharmacy-led retail (Apotheken)
+- Current Goal: Determine the commercial viability and expected profit of a 
+  German market entry within the first year.
+
+MARKET CONTEXT
+- German Population: 80 million people
+- Average Cold Frequency: 2 colds per person, per year
+- Market Penetration: Only a segment of the population buys over-the-counter (OTC) 
+  cold medication.
+- Competitive Landscape: Several established players exist in the "symptom relief" 
+  category, but Pharma-C is marketed as a "preventative" breakthrough.
+- Regulation: Germany has strict pricing and advertising regulations for 
+  pharmaceutical products.
+
+FINANCIAL DATA (GERMAN MARKET ESTIMATES)
+- Total Addressable Market (TAM): 160 million cold "episodes" annually.
+- Target Segment: 25% of people suffering from a cold will seek OTC medication.
+- Market Share Goal: GlobaPharm targets a 20% share of the OTC cold medication segment.
+- Marketing & Sales Investment: €40 million (annual fixed costs).
+- Retail Margin: Pharmacies take a 20% cut of the retail price.
+- VAT: 10% (deducted from the retail price before GlobaPharm revenue).
+
+ANALYSIS & CALCULATIONS
+- Price to Consumer: €10.00
+- Less VAT (10%): €9.00
+- Less Pharmacy Margin (20% of €10): €2.00
+- Revenue per Pack to GlobaPharm: €7.00
+- Variable Cost per Pack: €2.00
+- Profit Contribution per Pack: €5.00
+
+- Volume Calculation: 
+  (80M people * 2 colds) * 25% (OTC buyers) * 20% (Market Share) = 8M packs sold.
+
+- Annual Profit Calculation:
+  (8M packs * €5.00 contribution) - €40M fixed costs = €0.
+
+THE DECISION
+The initial analysis shows a Year 1 "Breakeven" result (€0 profit). GlobaPharm 
+leadership must now decide if the strategic value of entering the German market 
+outweighs the lack of immediate profit. 
+
+Key considerations for the final recommendation:
+1. Long-term growth: Can market share be increased to 30% in Year 2?
+2. Economies of scale: Can manufacturing costs be reduced below €2.00?
+3. Strategic foothold: Is a presence in Germany necessary for a broader 
+   European rollout of Pharma-C?
